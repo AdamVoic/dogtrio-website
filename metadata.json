@@ -1,0 +1,6 @@
+{
+  "name": "Dog Trio",
+  "description": "Dog Trio salonas – profesionali šunų kirpykla ir grožio studija Vilniaus centre, Aušros Vartų g. 27. Šunų kirpimas, kailio priežiūra ir paruošimas parodoms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

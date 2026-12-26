@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#182631" />
+  <rect x="4" y="4" width="56" height="56" rx="9" stroke="#B99B69" stroke-opacity="0.5" stroke-width="1" />
+  <!-- Monogram D arch framing profile -->
+  <path
+    d="M19 18H28.5C37.5 18 43 23.6 43 32C43 40.4 37.5 46 28.5 46H19V18Z"
+    stroke="#F8F5EF"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <!-- Stylized T crossbar & stem integrated with subtle dog profile ear/snout curve -->
+  <path
+    d="M28 24H46M37 24V46"
+    stroke="#B99B69"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <!-- Subtle dog profile silhouette contour inside D -->
+  <path
+    d="M24 27C25.8 25.5 28.6 25.8 29.8 27.6C30.8 29.1 32.8 29.5 34.4 29.6C35.2 29.7 35.5 30.8 34.8 31.6C33.8 32.8 32.2 33.4 31 33.6C29.4 33.8 28.6 35.1 28.5 36.8C28.4 38.6 27.4 40 25.8 40.4"
+    stroke="#E7DCCB"
+    stroke-width="1.35"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Trio: three fine champagne gold strokes -->
+  <path d="M16 51.5H27" stroke="#B99B69" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M30 51.5H36" stroke="#B99B69" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M39 51.5H48" stroke="#B99B69" stroke-width="1.2" stroke-linecap="round" />
+</svg>
